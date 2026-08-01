@@ -1,0 +1,17 @@
+# Uploaded/generated images — don't commit customer test photos
+static/uploads/*
+!static/uploads/.gitkeep
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+*.code-workspace
