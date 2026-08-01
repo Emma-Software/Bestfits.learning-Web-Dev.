@@ -1286,6 +1286,10 @@ main.pricing-page {
     padding: 4vh 4vw;
 }
 
+.modal-overlay[hidden] {
+    display: none;
+}
+
 .payment-modal {
     position: relative;
     width: 100%;
@@ -1545,9 +1549,11 @@ main.pricing-page {
     nav {
         padding: 0 5vw;
     }
+
     .nav-toggle {
         display: flex;
     }
+
     .nav-links {
         position: fixed;
         top: var(--nav-h);
@@ -1559,31 +1565,39 @@ main.pricing-page {
         transition: transform 0.3s ease;
         z-index: 99;
     }
+
     .nav-links.open {
         transform: translateY(0);
     }
+
     .nav-ul {
         flex-direction: column;
         align-items: flex-start;
         gap: 0;
         padding: 1rem 0;
     }
+
     #nav-li {
         width: 100%;
     }
+
     #nav-li a {
         display: block;
         padding: 1rem 6vw;
     }
+
     #nav-li a::after {
         display: none;
     }
+
     .nav-toggle.open span:nth-child(1) {
         transform: translateY(7px) rotate(45deg);
     }
+
     .nav-toggle.open span:nth-child(2) {
         opacity: 0;
     }
+
     .nav-toggle.open span:nth-child(3) {
         transform: translateY(-7px) rotate(-45deg);
     }
